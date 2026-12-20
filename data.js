@@ -46,6 +46,7 @@ window.SITE = {
     { when: "Mar 2024 — now · Istanbul", title: "Data Scientist, Model Development", org: "Akbank", side: "ai",
       text: [
         "End-to-end credit risk models: an EBA-compliant CCF model, a PD module, PD/LGD for commercial lending and NPL models, plus portfolio monitoring on Gini, PD and DR. Promoted to Level 3 in July 2025 and to Level 2 in November 2026.",
+        "Built an agentic variable-monitoring workflow <span class=\"tag\">LLM agent</span> in Dataiku for a corporate credit application model. A plain-language request starts data preparation, rule checks (PSI, mean shift, missing rates) and an HTML report; a local LLM comments on each alert, and the results can be queried by chat.",
         "Built the KRKB AI Bulletin <span class=\"tag\">LLM agent</span>, a weekly AI and risk newsletter for Akbank employees, curated by an LLM agent and published through GitHub Actions.",
       ] },
     { when: "Sep 2023 — Mar 2024", title: "Jr. Data Scientist", org: "NextGeo",
@@ -56,6 +57,9 @@ window.SITE = {
 
   // status: "active" shows a teal dot. repo: leave "" for private projects.
   projects: [
+    { when: "2026 — now", status: "active", title: "AltyazAI — Turkish subtitles for English videos",
+      text: "Desktop app that transcribes a video with Whisper and translates it with a local LLM, keeping technical terms in English. Adds chapters, summaries, live subtitles and Q&A that cites moments in the video.",
+      tags: ["Whisper","Ollama","RAG","Python"], repo: "https://github.com/demirelmrtcn/AltyazAI" },
     { when: "2026 — now", status: "active", title: "Jarvis — local multi-agent assistant",
       text: "Three LLM agents (indicator, news, orchestrator) on a local Qwen3 model, RAG over past analyses, and a training coach with source-cited answers.",
       tags: ["Ollama","RAG","ChromaDB","FastAPI"], repo: "" },
@@ -75,7 +79,7 @@ window.SITE = {
     risk:  ["PD / LGD / CCF","EBA guidelines","Gini · DR monitoring","SAS","Statistical modeling"],
     ml:    ["Python","scikit-learn","TensorFlow / Keras","Tree-based models"],
     ai:    ["Multi-agent LLMs","RAG · ChromaDB","Ollama · Qwen3","Whisper"],
-    tools: ["SQL","FastAPI"],
+    tools: ["SQL","FastAPI","Dataiku"],
   },
 
   // Stack "vector search" demo: each query mixes the stack groups above (weights 0–1)
