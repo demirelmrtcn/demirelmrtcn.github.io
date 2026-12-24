@@ -58,7 +58,7 @@ window.SITE = {
   // status: "active" shows a teal dot. repo: leave "" for private projects.
   projects: [
     { when: "2026 — now", status: "active", title: "AltyazAI — Turkish subtitles for English videos",
-      text: "Desktop app that transcribes a video with Whisper and translates it with a local LLM, keeping technical terms in English. Adds chapters, summaries, live subtitles and Q&A that cites moments in the video.",
+      text: "Desktop app that transcribes a video with Whisper and translates it with a local LLM, keeping technical terms in English. Includes a built-in player with editable subtitles, live subtitles, chapter summaries, and search and Q&A across the whole library, with answers that cite the video and minute.",
       tags: ["Whisper","Ollama","RAG","Python"], repo: "https://github.com/demirelmrtcn/AltyazAI" },
     { when: "2026 — now", status: "active", title: "Jarvis — local multi-agent assistant",
       text: "Three LLM agents (indicator, news, orchestrator) on a local Qwen3 model, RAG over past analyses, and a training coach with source-cited answers.",
